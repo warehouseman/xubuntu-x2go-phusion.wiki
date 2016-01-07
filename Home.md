@@ -192,4 +192,17 @@ Forks and pull requests : [xubuntu-x2go-phusion on GitHub](https://github.com/wa
     cnt_yourTest0102
     yourself@Toshy:~/docker$ 
 
+### Connecting
+
+![Create New Session](https://github.com/warehouseman/xubuntu-x2go-phusion/blob/master/images/x2go_newsess.png)
+
+![New Session Button](https://github.com/warehouseman/xubuntu-x2go-phusion/blob/master/images/x2go_client.png)
+
+![Starting Session](https://github.com/warehouseman/xubuntu-x2go-phusion/blob/master/images/x2go_starting.png)
+
+![New Machine Starting](https://github.com/warehouseman/xubuntu-x2go-phusion/blob/master/images/x2go_xub.png)
+
+![New Machine Starting](https://github.com/warehouseman/xubuntu-x2go-phusion/blob/master/images/x2go_xubready.png)
+
+
 
