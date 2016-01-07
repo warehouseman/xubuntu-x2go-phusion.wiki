@@ -194,6 +194,8 @@ Forks and pull requests : [xubuntu-x2go-phusion on GitHub](https://github.com/wa
 
 ### Connecting
 
+![Test](https://github.com/warehouseman/xubuntu-x2go-phusion/blob/master/images/ArtifactsTab.png)
+
 ![Create New Session](https://github.com/warehouseman/xubuntu-x2go-phusion/blob/master/images/x2go_newsess.png)
 
 ![New Session Button](https://github.com/warehouseman/xubuntu-x2go-phusion/blob/master/images/x2go_client.png)
