@@ -171,21 +171,21 @@ Forks and pull requests : [xubuntu-x2go-phusion on GitHub](https://github.com/wa
      etc.
     
 
- #### Stop the Container
+#### Stop the Container
  
     yourself@Toshy:~/docker$
     yourself@Toshy:~/docker$ docker stop ${CONTAINER}
     cnt_yourTest0102
     yourself@Toshy:~/docker$
  
- #### Delete the Container
+#### Delete the Container
  
     yourself@Toshy:~/docker$
     yourself@Toshy:~/docker$ docker rm ${CONTAINER}
     cnt_yourTest0102
     yourself@Toshy:~/docker$ 
     
- #### Delete the Image
+#### Delete the Image
  
     yourself@Toshy:~/docker$
     yourself@Toshy:~/docker$ docker rmi ${IMAGE}
